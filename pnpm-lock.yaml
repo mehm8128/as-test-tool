@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^2.0.0
-        version: 2.1.11(hono@4.13.13)
+        version: 2.1.11(hono@4.13.24)
       clsx:
         specifier: ^2.1.1
         version: 2.1.1
@@ -19,7 +19,7 @@ importers:
         version: 17.4.2
       hono:
         specifier: ^4.11.4
-        version: 4.13.13
+        version: 4.13.24
       jotai:
         specifier: ^2.16.2
         version: 2.20.3(@types/react@19.2.18)(react@19.2.8)
@@ -1020,9 +1020,6 @@ packages:
   '@types/node@20.19.43':
     resolution: {integrity: sha512-6oYBAi5ikg4Pl+kGsoYtawUMBT2zZMCvPNF7pVLnHZfd1zf38DRiWn/gT01RYCdUqkv7Fhr+C9ot4/tb+2sVvA==}
 
-  '@types/node@25.9.12':
-    resolution: {integrity: sha512-49uWGmIcvfuuEnFIm83Pn7MGcDvdY8UQ3v3DF4O0ouWbElWTaT/HudacSntQwFrnLAgiMoKtXEVV5dFC+DZ2cQ==}
-
   '@types/node@25.9.13':
     resolution: {integrity: sha512-vzPPlEs2Veumo9M6+khDmALe3ToEonwvctSNFye/nwEFS3KhUzyxCKfZkbZLnDi03qF4PfUiB81X7thgjAbntg==}
 
@@ -1810,8 +1807,8 @@ packages:
     resolution: {integrity: sha512-eSmmWE5bZTK2Nou4g0AI3zZ9rswp7GRKoKXS1BLUkvPviOqs4YTN1djQIqrXy9k5gEtdLPy86JjRwsNM9tnDcA==}
     engines: {node: '>=0.10.0'}
 
-  hono@4.13.13:
-    resolution: {integrity: sha512-CQ46U0ZkAGmbT/4UxdzzGJpacP2IeKgY4a5/tOI9AABbpOMfK739wfDXmv1usCk+3RkKj1hQy4/fjhiwa2xlrA==}
+  hono@4.13.24:
+    resolution: {integrity: sha512-p981GJXImXdtToFBi2P9SiopUeDDqGiFYj/J29F0bNw9QiiTS/pyU5MwA2VhJCOdg0BD9rCamVrxVSv23PxPeg==}
     engines: {node: '>=16.9.0'}
 
   html-entities@2.6.0:
@@ -3179,9 +3176,9 @@ snapshots:
   '@esbuild/win32-x64@0.28.1':
     optional: true
 
-  '@hono/node-server@2.1.11(hono@4.13.13)':
+  '@hono/node-server@2.1.11(hono@4.13.24)':
     dependencies:
-      hono: 4.13.13
+      hono: 4.13.24
 
   '@img/colour@1.1.0': {}
 
@@ -3772,10 +3769,6 @@ snapshots:
     dependencies:
       undici-types: 6.21.0
 
-  '@types/node@25.9.12':
-    dependencies:
-      undici-types: 7.24.6
-
   '@types/node@25.9.13':
     dependencies:
       undici-types: 7.24.6
@@ -3802,11 +3795,11 @@ snapshots:
 
   '@types/ws@8.18.1':
     dependencies:
-      '@types/node': 25.9.12
+      '@types/node': 25.9.13
 
   '@types/yauzl@2.10.3':
     dependencies:
-      '@types/node': 25.9.12
+      '@types/node': 25.9.13
     optional: true
 
   '@typescript-eslint/project-service@8.71.2(supports-color@10.2.2)(typescript@6.0.3)':
@@ -4612,7 +4605,7 @@ snapshots:
     dependencies:
       parse-passwd: 1.0.0
 
-  hono@4.13.13: {}
+  hono@4.13.24: {}
 
   html-entities@2.6.0: {}
 
