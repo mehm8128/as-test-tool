@@ -26,4 +26,4 @@ generated
 # Environment variables
 .dev.vars
 
-.wrangler
+.cloudflare/

@@ -14,8 +14,7 @@ import {
   generateTestLink,
   normalizeProcedureAndExpectedResults,
   type ProcedureAndExpectedResult
-} from '../_utils'
-import { handle } from 'hono/cloudflare-pages'
+} from './_utils'
 
 interface Env {
   APP_GITHUB_TOKEN: string
@@ -171,4 +170,4 @@ app.get('/tests/html/:testId', async (c) => {
   }
 })
 
-export const onRequest = handle(app)
+export default app
