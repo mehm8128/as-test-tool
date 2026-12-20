@@ -4,7 +4,8 @@ import * as entrypoint from './worker/index.ts' with { type: 'cf-worker' }
 export default defineConfig({
   worker: {
     name: 'as-test-tool',
-    compatibilityDate: '2026-07-08',
+    compatibilityDate: '2026-12-20',
+    compatibilityFlags: ['nodejs_compat'],
     entrypoint,
     assets: {
       notFoundHandling: 'single-page-application',
